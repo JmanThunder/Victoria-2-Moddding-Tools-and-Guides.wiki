@@ -64,6 +64,8 @@
 ### Image editors
 ### [Paint.net](https://www.dotpdn.com/downloads/pdn.html)
 ### [GIMP](https://www.gimp.org/downloads/)
+### HEX Editor(unit models)
+### [HxD](https://mh-nexus.de/en/hxd/)
 
 ## General Practices
 
