@@ -36,6 +36,8 @@
 ### [Scenario Editor](https://sourceforge.net/projects/eug/files/Clausewitz%20Scenario%20Editor/Scenario_Editor_0.9.7.zip/download)
 ![image](https://user-images.githubusercontent.com/53799051/151111327-016ff110-2712-4b43-b6f9-c43973ed3124.png)
 ### [Nation Establisher (Tag Maker)](https://forum.paradoxplaza.com/forum/threads/victoria-2-tag-creator.685792/)
+### Vanilla Provinces and IDs
+![image](https://user-images.githubusercontent.com/53799051/151214190-ac816c93-f2fd-46c7-b4a2-496ee2a499a5.png)
 ### [Victoria 2 Utilities (includes the 2 above but outdated)](https://www.dropbox.com/s/f6p3sj0oz6qd5kk/Vic2%20Utilities.rar?dl=0)
 #### The Victoria 2 Utilities include
 #### -**Positions Editor**: Modify where things appear in each province
@@ -52,7 +54,7 @@
 ### [Victoria II Mod Cleaner(makes mods more readable to Victoria 2)](https://github.com/ze/v2tools)
 ### [Terrain Editor](https://drive.google.com/file/d/165jAW8iTrUxv4XUEMUUw0mk_VBzyzatV/view?usp=sharing)
 ### [Missing Bracket Finder (when the validator says "line -1, column -1")](https://jmrchelani.github.io/missing-braces-finder/) 
-### [Blank Map Maker](https://cdn.discordapp.com/attachments/791309512652226591/910351549690171452/ck2autoborder.7z)The tool requires [Processing3](https://processing.org/download)
+### [Blank Map Maker](https://cdn.discordapp.com/attachments/791309512652226591/910351549690171452/ck2autoborder.7z)The tool requires[Processing3](https://processing.org/download)
 ### [Victoria 2 Province Creator](https://github.com/Cukla/VicII-Province-Creator/releases) and [Experimental Version (Can edit existing provinces but make break)](https://cdn.discordapp.com/attachments/933500881880616980/935323895681142834/Vic2_province_creator.zip)
 ![image](https://user-images.githubusercontent.com/53799051/151108543-09e4ebbd-dbc7-428d-b0a8-b914b184bc07.png)
 
@@ -64,8 +66,6 @@
 ### Image editors
 ### [Paint.net](https://www.dotpdn.com/downloads/pdn.html)
 ### [GIMP](https://www.gimp.org/downloads/)
-### HEX Editor(unit models)
-### [HxD](https://mh-nexus.de/en/hxd/)
 
 ## General Practices
 
@@ -87,3 +87,4 @@
 ####	option B = EVTOPTB##########", etc.
 #### - Keep events in each file either in numerical order or group order for event chains in each file
 #### - Use Audax Validator after any edits
+  
